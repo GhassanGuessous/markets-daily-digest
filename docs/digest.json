@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-08T17:18:22.243978+00:00",
+  "generated_at": "2026-12-09T02:57:28.930628+00:00",
   "global": [
     {
       "name": "Brent Crude Oil",
-      "price": 89.84,
+      "price": 90.66,
       "currency": "USD",
-      "usd": 89.84,
-      "mad": 911.53,
-      "pct": -0.06
+      "usd": 90.66,
+      "mad": 921.1,
+      "pct": 0.86
     },
     {
       "name": "WTI Crude Oil",
-      "price": 81.56,
+      "price": 82.12,
       "currency": "USD",
-      "usd": 81.56,
-      "mad": 827.52,
-      "pct": -0.04
+      "usd": 82.12,
+      "mad": 834.33,
+      "pct": 0.65
     },
     {
       "name": "Gold (per gram)",
-      "price": 122.0,
+      "price": 121.16,
       "currency": "USD",
-      "usd": 122.0,
-      "mad": 1237.84,
-      "pct": 0.26
+      "usd": 121.16,
+      "mad": 1230.97,
+      "pct": -0.43
     },
     {
       "name": "Silver (per gram)",
-      "price": 1.45,
+      "price": 1.44,
       "currency": "USD",
-      "usd": 1.45,
-      "mad": 14.71,
-      "pct": 1.25
+      "usd": 1.44,
+      "mad": 14.63,
+      "pct": 0.41
     },
     {
       "name": "S&P 500",
-      "price": 7230.89,
+      "price": 7257.08,
       "currency": "USD",
-      "usd": 7230.89,
-      "mad": 73366.06,
-      "pct": 0.12
+      "usd": 7257.08,
+      "mad": 73731.21,
+      "pct": 0.48
     },
     {
       "name": "CAC 40",
       "price": 8310.46,
       "currency": "EUR",
-      "usd": 9027.64,
-      "mad": 91596.23,
+      "usd": 9026.34,
+      "mad": 91706.76,
       "pct": -0.43
     },
     {
       "name": "Bitcoin (BTC)",
-      "price": 46369.38,
+      "price": 47065.35,
       "currency": "USD",
-      "usd": 46369.38,
-      "mad": 470473.0,
-      "pct": -2.18
+      "usd": 47065.35,
+      "mad": 478179.25,
+      "pct": -0.71
     },
     {
       "name": "Ethereum (ETH)",
-      "price": 1409.15,
+      "price": 1414.2,
       "currency": "USD",
-      "usd": 1409.15,
-      "mad": 14297.52,
-      "pct": -2.28
+      "usd": 1414.2,
+      "mad": 14368.13,
+      "pct": -1.93
     }
   ],
   "fx": {
-    "USD/MAD": 10.1462,
-    "EUR/MAD": 11.0218
+    "USD/MAD": 10.1599,
+    "EUR/MAD": 11.0351
   },
   "masi": [
     {
