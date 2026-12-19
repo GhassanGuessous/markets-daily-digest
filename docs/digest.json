@@ -1,74 +1,74 @@
 {
-  "generated_at": "2026-12-18T21:21:37.351916+00:00",
+  "generated_at": "2026-12-19T02:50:42.219036+00:00",
   "global": [
     {
       "name": "Brent Crude Oil",
-      "price": 88.14,
+      "price": 88.23,
       "currency": "USD",
-      "usd": 88.14,
-      "mad": 909.82,
-      "pct": -1.7
+      "usd": 88.23,
+      "mad": 911.57,
+      "pct": -1.59
     },
     {
       "name": "WTI Crude Oil",
-      "price": 81.02,
+      "price": 81.05,
       "currency": "USD",
-      "usd": 81.02,
-      "mad": 836.32,
-      "pct": -0.6
+      "usd": 81.05,
+      "mad": 837.38,
+      "pct": -0.56
     },
     {
       "name": "Gold (per gram)",
-      "price": 118.03,
+      "price": 118.16,
       "currency": "USD",
-      "usd": 118.03,
-      "mad": 1218.35,
-      "pct": -1.7
+      "usd": 118.16,
+      "mad": 1220.79,
+      "pct": -1.59
     },
     {
       "name": "Silver (per gram)",
-      "price": 1.38,
+      "price": 1.39,
       "currency": "USD",
-      "usd": 1.38,
-      "mad": 14.24,
-      "pct": -0.82
+      "usd": 1.39,
+      "mad": 14.36,
+      "pct": -0.5
     },
     {
       "name": "S&P 500",
       "price": 7301.33,
       "currency": "USD",
       "usd": 7301.33,
-      "mad": 75367.25,
+      "mad": 75435.15,
       "pct": 1.46
     },
     {
       "name": "CAC 40",
       "price": 8154.31,
       "currency": "EUR",
-      "usd": 8723.79,
-      "mad": 90050.49,
+      "usd": 8714.92,
+      "mad": 90039.89,
       "pct": 0.99
     },
     {
       "name": "Bitcoin (BTC)",
-      "price": 45560.1,
+      "price": 46773.54,
       "currency": "USD",
-      "usd": 45560.1,
-      "mad": 470289.58,
-      "pct": 1.76
+      "usd": 46773.54,
+      "mad": 483250.18,
+      "pct": 4.47
     },
     {
       "name": "Ethereum (ETH)",
-      "price": 1494.57,
+      "price": 1556.15,
       "currency": "USD",
-      "usd": 1494.57,
-      "mad": 15427.55,
-      "pct": 4.13
+      "usd": 1556.15,
+      "mad": 16077.67,
+      "pct": 8.42
     }
   ],
   "fx": {
-    "USD/MAD": 10.3224,
-    "EUR/MAD": 11.0433
+    "USD/MAD": 10.3317,
+    "EUR/MAD": 11.042
   },
   "masi": [
     {
