@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T22:27:41.632390+00:00",
+  "generated_at": "2026-12-25T03:35:36.809603+00:00",
   "global": [
     {
       "name": "Brent Crude Oil",
       "price": 88.22,
       "currency": "USD",
       "usd": 88.22,
-      "mad": 909.63,
+      "mad": 907.59,
       "pct": -2.68
     },
     {
@@ -14,7 +14,7 @@
       "price": 80.93,
       "currency": "USD",
       "usd": 80.93,
-      "mad": 834.46,
+      "mad": 832.59,
       "pct": -0.44
     },
     {
@@ -22,7 +22,7 @@
       "price": 117.24,
       "currency": "USD",
       "usd": 117.24,
-      "mad": 1208.85,
+      "mad": 1206.14,
       "pct": 0.78
     },
     {
@@ -30,7 +30,7 @@
       "price": 1.37,
       "currency": "USD",
       "usd": 1.37,
-      "mad": 14.13,
+      "mad": 14.09,
       "pct": 3.12
     },
     {
@@ -38,36 +38,36 @@
       "price": 7430.93,
       "currency": "USD",
       "usd": 7430.93,
-      "mad": 76619.58,
+      "mad": 76447.92,
       "pct": 0.71
     },
     {
       "name": "CAC 40",
       "price": 8382.2,
       "currency": "EUR",
-      "usd": 8952.32,
+      "usd": 8972.42,
       "mad": 92306.46,
       "pct": 0.32
     },
     {
       "name": "Bitcoin (BTC)",
-      "price": 49292.71,
+      "price": 49250.27,
       "currency": "USD",
-      "usd": 49292.71,
-      "mad": 508252.2,
-      "pct": 4.88
+      "usd": 49250.27,
+      "mad": 506676.93,
+      "pct": 4.79
     },
     {
       "name": "Ethereum (ETH)",
-      "price": 1563.69,
+      "price": 1561.48,
       "currency": "USD",
-      "usd": 1563.69,
-      "mad": 16123.05,
-      "pct": 2.6
+      "usd": 1561.48,
+      "mad": 16064.19,
+      "pct": 2.45
     }
   ],
   "fx": {
-    "USD/MAD": 10.3109,
+    "USD/MAD": 10.2878,
     "EUR/MAD": 11.0122
   },
   "masi": [
