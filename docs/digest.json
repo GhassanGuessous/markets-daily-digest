@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-27T03:00:43.625371+00:00",
+  "generated_at": "2026-12-27T12:13:36.780274+00:00",
   "global": [
     {
       "name": "Brent Crude Oil",
-      "price": 90.8,
+      "price": 87.94,
       "currency": "USD",
-      "usd": 90.8,
-      "mad": 934.05,
-      "pct": 0.17
+      "usd": 87.94,
+      "mad": 904.63,
+      "pct": -2.99
     },
     {
       "name": "WTI Crude Oil",
-      "price": 80.93,
+      "price": 80.63,
       "currency": "USD",
-      "usd": 80.93,
-      "mad": 832.52,
-      "pct": -0.44
+      "usd": 80.63,
+      "mad": 829.43,
+      "pct": -0.81
     },
     {
       "name": "Gold (per gram)",
-      "price": 117.24,
+      "price": 117.4,
       "currency": "USD",
-      "usd": 117.24,
-      "mad": 1206.04,
-      "pct": 0.78
+      "usd": 117.4,
+      "mad": 1207.68,
+      "pct": 0.91
     },
     {
       "name": "Silver (per gram)",
-      "price": 1.36,
+      "price": 1.38,
       "currency": "USD",
-      "usd": 1.36,
-      "mad": 13.99,
-      "pct": 2.32
+      "usd": 1.38,
+      "mad": 14.2,
+      "pct": 3.25
     },
     {
       "name": "S&P 500",
@@ -51,19 +51,19 @@
     },
     {
       "name": "Bitcoin (BTC)",
-      "price": 49171.43,
+      "price": 49911.81,
       "currency": "USD",
-      "usd": 49171.43,
-      "mad": 505821.58,
-      "pct": -1.37
+      "usd": 49911.81,
+      "mad": 513437.8,
+      "pct": 1.25
     },
     {
       "name": "Ethereum (ETH)",
-      "price": 1575.34,
+      "price": 1597.18,
       "currency": "USD",
-      "usd": 1575.34,
-      "mad": 16205.37,
-      "pct": -0.79
+      "usd": 1597.18,
+      "mad": 16430.03,
+      "pct": 1.21
     }
   ],
   "fx": {
