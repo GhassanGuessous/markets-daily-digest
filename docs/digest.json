@@ -1,69 +1,69 @@
 {
-  "generated_at": "2026-12-29T14:04:31.456307+00:00",
+  "generated_at": "2026-12-29T21:38:35.554403+00:00",
   "global": [
     {
       "name": "Brent Crude Oil",
-      "price": 88.0,
+      "price": 86.85,
       "currency": "USD",
-      "usd": 88.0,
-      "mad": 903.21,
-      "pct": -2.38
+      "usd": 86.85,
+      "mad": 891.41,
+      "pct": -3.66
     },
     {
       "name": "WTI Crude Oil",
-      "price": 79.97,
+      "price": 78.74,
       "currency": "USD",
-      "usd": 79.97,
-      "mad": 820.8,
-      "pct": 0.1
+      "usd": 78.74,
+      "mad": 808.17,
+      "pct": -1.44
     },
     {
       "name": "Gold (per gram)",
-      "price": 115.87,
+      "price": 114.25,
       "currency": "USD",
-      "usd": 115.87,
-      "mad": 1189.27,
-      "pct": 0.03
+      "usd": 114.25,
+      "mad": 1172.64,
+      "pct": -1.37
     },
     {
       "name": "Silver (per gram)",
-      "price": 1.37,
+      "price": 1.33,
       "currency": "USD",
-      "usd": 1.37,
-      "mad": 14.06,
-      "pct": 2.19
+      "usd": 1.33,
+      "mad": 13.65,
+      "pct": -0.6
     },
     {
       "name": "S&P 500",
-      "price": 7418.97,
+      "price": 7393.4,
       "currency": "USD",
-      "usd": 7418.97,
-      "mad": 76146.82,
-      "pct": -0.16
+      "usd": 7393.4,
+      "mad": 75884.38,
+      "pct": -0.34
     },
     {
       "name": "CAC 40",
-      "price": 8393.72,
+      "price": 8396.09,
       "currency": "EUR",
-      "usd": 8978.36,
-      "mad": 92152.13,
-      "pct": -0.09
+      "usd": 8980.9,
+      "mad": 92178.15,
+      "pct": -0.06
     },
     {
       "name": "Bitcoin (BTC)",
-      "price": 48176.85,
+      "price": 47946.73,
       "currency": "USD",
-      "usd": 48176.85,
-      "mad": 494477.55,
-      "pct": -1.61
+      "usd": 47946.73,
+      "mad": 492115.65,
+      "pct": -2.08
     },
     {
       "name": "Ethereum (ETH)",
-      "price": 1544.62,
+      "price": 1534.59,
       "currency": "USD",
-      "usd": 1544.62,
-      "mad": 15853.67,
-      "pct": -1.8
+      "usd": 1534.59,
+      "mad": 15750.72,
+      "pct": -2.43
     }
   ],
   "fx": {
@@ -73,13 +73,13 @@
   "masi": [
     {
       "name": "MASI",
-      "mad": 16268.73,
-      "pct": 0.44
+      "mad": 16238.98,
+      "pct": 0.26
     },
     {
       "name": "MASI 20",
-      "mad": 1209.36,
-      "pct": 0.31
+      "mad": 1208.66,
+      "pct": 0.25
     }
   ]
 }
