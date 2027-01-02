@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:44:31.453731+00:00",
+  "generated_at": "2027-01-02T09:42:13.188319+00:00",
   "global": [
     {
       "name": "Brent Crude Oil",
@@ -51,19 +51,19 @@
     },
     {
       "name": "Bitcoin (BTC)",
-      "price": 47161.62,
+      "price": 47012.81,
       "currency": "USD",
-      "usd": 47161.62,
-      "mad": 485830.71,
-      "pct": -4.38
+      "usd": 47012.81,
+      "mad": 484297.76,
+      "pct": -0.7
     },
     {
       "name": "Ethereum (ETH)",
-      "price": 1546.7,
+      "price": 1524.51,
       "currency": "USD",
-      "usd": 1546.7,
-      "mad": 15933.18,
-      "pct": -3.19
+      "usd": 1524.51,
+      "mad": 15704.59,
+      "pct": -1.57
     }
   ],
   "fx": {
